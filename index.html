@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <title>HomeCare | HAZ HealthCare</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="HomeCare landing page layanan kesehatan panggilan dan konsultasi dokter" name="keywords">
+        <meta content="HomeCare landing page layanan kesehatan panggilan dan konsultasi dokter" name="description">
+
+        <link href="img/logo.png" rel="icon">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:300;400;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="lib/datatables/jquery.dataTables.min.css" rel="stylesheet">
+        <link href="lib/slick/slick.css" rel="stylesheet">
+        <link href="lib/slick/slick-theme.css" rel="stylesheet">
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body data-spy="scroll" data-target=".navbar" data-offset="51">
+        <div class="wrapper">
+            <div class="sidebar">
+                <div class="sidebar-header" style="height: 40%; background-color: #fff;">
+                    <img src="img/logo.png" alt="HAZ HealthCare Logo">
+                </div>
+                <div class="sidebar-content">
+                    <nav class="navbar navbar-expand-md bg-dark navbar-dark">
+                        <a href="#" class="navbar-brand">Menu</a>
+                        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarCollapse">
+                            <ul class="nav navbar-nav">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#header">Home<i class="fa fa-home"></i></a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#about">About<i class="fa fa-address-card"></i></a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#portfolio">Layanan<i class="fa fa-tasks"></i></a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#contact">Kontak<i class="fa fa-envelope"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+                <div class="sidebar-footer">
+                    <a href="https://wa.me/6285718334941" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="content">
+                <div class="header" id="header">
+                    <div class="content-inner">
+                        <div class="hero-copy">
+                            <p class="hero-text">Welcome to</p>
+                            <h1 class="hero-brand">HAZ</h1>
+                            <p class="hero-text">HealthCare</p>
+                            <h2></h2>
+                            <div class="typed-text">Pelayanan, Kesehatan, Panggilan</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="large-btn">
+                    <div class="content-inner">
+                        <a class="btn" href="#contact"><i class="fa fa-stethoscope"></i>Konsultasi</a>
+                        <a class="btn" href="#portfolio"><i class="fa fa-hands-helping"></i>Panggilan Dokter</a>
+                    </div>
+                </div>
+
+                <div class="about" id="about">
+                    <div class="content-inner">
+                        <div class="content-header">
+                            <h2>About</h2>
+                        </div>
+                        <div class="row align-items-center">
+                            <div class="col-md-6 col-lg-5">
+                                <img src="img/logo.png" alt="HAZ HealthCare Logo">
+                            </div>
+                            <div class="col-md-6 col-lg-7">
+                                <p>
+                                    HAZ HealthCare hadir untuk memberikan solusi layanan kesehatan yang praktis, cepat, dan terpercaya bagi keluarga Anda. Kami menyediakan layanan konsultasi dokter, pemeriksaan mandiri, serta kunjungan dokter ke rumah untuk kebutuhan kesehatan yang tidak bisa menunggu.
+                                </p>
+                                <p>
+                                    Dengan tim tenaga kesehatan yang siap membantu, kami fokus pada pelayanan yang nyaman, ramah, dan sesuai kebutuhan pasien. Mulai dari pemeriksaan dasar, terapi ringan, hingga layanan panggilan rumah, semua dirancang agar masyarakat tetap mendapatkan perawatan terbaik tanpa harus antre atau meninggalkan rumah.
+                                </p>
+                                <a class="btn" href="#contact">Hubungi Kami</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio" id="portfolio">
+                    <div class="content-inner">
+                        <div class="content-header">
+                            <h2>Layanan</h2>
+                        </div>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <ul id="portfolio-flters">
+                                    <li data-target=".paket-mcu" class="filter-active">Paket MCU</li>
+                                    <li data-target=".paket-injeksi">Paket Injeksi</li>
+                                    <li data-target=".paket-infus">Paket Infus</li>
+                                    <li data-target=".tindakan-medis">Tindakan Medis</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="service-panels">
+                            <div class="service-panel paket-mcu active">
+                                <div class="portfolio-wrap service-card">
+                                    <h3>Paket MCU</h3>
+                                    <table class="service-table table table-striped table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Layanan</th>
+                                                <th>Harga</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Kolesterol</td><td>Rp 25.000</td></tr>
+                                            <tr><td>Gula Darah</td><td>Rp 15.000</td></tr>
+                                            <tr><td>Asam Urat</td><td>Rp 15.000</td></tr>
+                                            <tr><td>Paket Komplit MCU (free tensi darah)</td><td>Rp 50.000</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div class="service-panel paket-injeksi">
+                                <div class="portfolio-wrap service-card">
+                                    <h3>Paket Injeksi</h3>
+                                    <table class="service-table table table-striped table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Layanan</th>
+                                                <th>Harga</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Suntik Vit C + Booster</td><td>Rp 150.000</td></tr>
+                                            <tr><td>Suntik Lambung</td><td>Rp 100.000</td></tr>
+                                            <tr><td>Suntik Alergi</td><td>Rp 100.000</td></tr>
+                                            <tr><td>Suntik KB 1 bulan &amp; 3 bulan</td><td>Rp 50.000</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div class="service-panel paket-infus">
+                                <div class="portfolio-wrap service-card">
+                                    <h3>Paket Infus</h3>
+                                    <table class="service-table table table-striped table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Layanan</th>
+                                                <th>Harga</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Infus Paket Lengkap (Booster + Asam Lambung + demam)</td><td>Rp 350.000</td></tr>
+                                            <tr><td>Infus Vit C + Booster</td><td>Rp 250.000</td></tr>
+                                            <tr><td>Infus Demam (free obat oral)</td><td>Rp 150.000</td></tr>
+                                            <tr><td>Infus Demam + Booster</td><td>Rp 300.000</td></tr>
+                                            <tr><td>Infus Lambung</td><td>Rp 300.000</td></tr>
+                                            <tr><td>Loading Cairan Infus</td><td>Rp 100.000</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <div class="service-panel tindakan-medis">
+                                <div class="portfolio-wrap service-card">
+                                    <h3>Perawatan &amp; Tindakan Medis</h3>
+                                    <table class="service-table table table-striped table-bordered">
+                                        <thead>
+                                            <tr>
+                                                <th>Layanan</th>
+                                                <th>Harga</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr><td>Konsultasi Dokter</td><td>Rp 100.000</td></tr>
+                                            <tr><td>Pasang NGT (Selang Makanan)</td><td>Rp 200.000</td></tr>
+                                            <tr><td>Pasang Kateter (Selang Kencing)</td><td>Rp 200.000</td></tr>
+                                            <tr><td>Lepas NGT &amp; Kateter</td><td>Rp 30.000</td></tr>
+                                            <tr><td>Perawatan Luka</td><td>Rp 50.000 - Rp 500.000</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact" id="contact">
+                    <div class="content-inner">
+                        <div class="content-header">
+                            <h2>Kontak</h2>
+                        </div>
+                        <div class="row align-items-center">
+                            <div class="col-md-6">
+                                <div class="contact-info">
+                                    <p><i class="fa fa-user"></i>HAZ HealthCare</p>
+                                    <p><i class="fa fa-tag"></i>Pelayanan Kesehatan &amp; Panggilan Dokter</p>
+                                    <p><i class="fa fa-envelope"></i><a href="mailto:hazhealthcare@gmail.com">hazhealthcare@gmail.com</a></p>
+                                    <p><i class="fa fa-phone"></i><a href="tel:085718334941">0857-1833-4941</a></p>
+                                    <p><i class="fa fa-map-marker"></i>Cipondoh, Tangerang, Banten</p>
+                                    <div class="social">
+                                        <a class="btn" href="https://wa.me/6285718334941" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                                        <a class="btn" href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+                                        <a class="btn" href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form">
+                                    <form action="https://formsubmit.co/hazhealthcare@gmail.com" method="POST">
+                                        <input type="hidden" name="_captcha" value="false">
+                                        <input type="hidden" name="_subject" value="Pesan baru dari HomeCare landing page">
+                                        <div class="form-row">
+                                            <div class="form-group col-md-6">
+                                                <input type="text" name="name" class="form-control" placeholder="Nama Anda" required />
+                                            </div>
+                                            <div class="form-group col-md-6">
+                                                <input type="email" name="email" class="form-control" placeholder="Email Anda" required />
+                                            </div>
+                                        </div>
+                                        <div class="form-group">
+                                            <input type="text" name="subject" class="form-control" placeholder="Subjek" required />
+                                        </div>
+                                        <div class="form-group">
+                                            <textarea name="message" class="form-control" rows="5" placeholder="Pesan" required></textarea>
+                                        </div>
+                                        <div><button class="btn" type="submit">Kirim Pesan</button></div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p>© <span id="year"></span> HomeCare</p>
+                        </div>
+                        <div class="col-md-6">
+                            <p>Designed by <a href="#">HAZ HealthCare</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="lib/datatables/jquery.min.js"></script>
+        <script src="lib/datatables/jquery.dataTables.min.js"></script>
+        <script src="js/main.js"></script>
+    </body>
+</html>
