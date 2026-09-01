@@ -340,6 +340,74 @@ a:focus {
     }
 }
 
+@media (max-width: 390px) {
+    .header .content-inner {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        min-height: 150px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        padding-left: 12px;
+        padding-right: 0 !important;
+        background-position: right !important;
+        background-size: 68% !important;
+        height: 100px;
+    }
+
+    .hero-copy {
+        max-width: 62%;
+    }
+
+    .hero-text {
+        font-size: 10px;
+        margin-bottom: 1px !important;
+    }
+
+    .hero-brand {
+        font-size: 28px;
+        -webkit-text-stroke: 1px #222222;
+        text-stroke: 1px #222222;
+    }
+
+    .header h2,
+    .header .typed-cursor {
+        font-size: 12px;
+        line-height: 1.2;
+    }
+
+    .large-btn .content-inner {
+        font-size: 0;
+        border-bottom-width: 12px;
+    }
+
+    .large-btn .btn {
+        width: 100%;
+        padding: 12px 10px;
+        font-size: 14px !important;
+    }
+
+    .large-btn .btn:last-child {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .portfolio .service-card .service-table th,
+    .portfolio .service-card .service-table td {
+        padding: 50px 0;
+        font-size: 12px !important;
+    }
+
+    .contact .contact-info p {
+        font-size: 8px;
+        letter-spacing: 0;
+        line-height: 1.5;
+    }
+
+    .contact .contact-info p i {
+        width: 18px;
+    }
+}
+
 /**********************************/
 /*********** Header CSS ***********/
 /**********************************/
@@ -417,7 +485,7 @@ a:focus {
 }
 
 .large-btn .btn:last-child {
-    color: #222222;
+    color: #fff;
     background: #FF6F61;
 }
 
@@ -492,14 +560,14 @@ a:focus {
 
 .about .btn {
     border-radius: 0;
-    color: #222222;
+    color: #fff;
     background: #FF6F61;
     transition: all .3s;
 }
 
 .about .btn:hover {
     color: #FF6F61;
-    background: #222222;
+    background: #fff;
 }
 
 /**********************************/
@@ -537,7 +605,7 @@ a:focus {
 .portfolio #portfolio-flters li:hover,
 .portfolio #portfolio-flters li.filter-active {
     background: #FF6F61;
-    color: #222222;
+    color: #fff;
 }
 
 .portfolio .portfolio-item {
@@ -609,6 +677,7 @@ a:focus {
     width: 100%;
     margin-bottom: 0;
     border-collapse: collapse;
+    table-layout: fixed;
     overflow: hidden;
 }
 
@@ -619,6 +688,15 @@ a:focus {
     color: #444;
     border: 1px solid rgba(34, 34, 34, 0.08);
     vertical-align: middle;
+    word-break: break-word;
+}
+
+.portfolio .service-card .service-table th:nth-child(2),
+.portfolio .service-card .service-table td:nth-child(2) {
+    width: 28%;
+    min-width: 110px;
+    white-space: normal;
+    text-align: right;
 }
 
 .portfolio .service-card .service-table thead th {
@@ -636,7 +714,7 @@ a:focus {
 .portfolio .service-card .service-table tbody td:last-child {
     font-weight: 700;
     color: #222222;
-    white-space: nowrap;
+    white-space: normal;
 }
 
 .dataTables_wrapper .dataTables_length,
@@ -719,7 +797,7 @@ a:focus {
     width: 35px;
     height: 35px;
     padding: 5px 0;
-    color: #222222;
+    color: #fff;
     background: #FF6F61;
     border-radius: 0;
     margin-top: 15px;
@@ -733,7 +811,7 @@ a:focus {
 
 .contact .social a:hover {
     color: #FF6F61;
-    background: #222222;
+    background: #fff;
 }
 
 .contact .form {
@@ -752,7 +830,7 @@ a:focus {
 }
 
 .contact .form .btn {
-    color: #222222;
+    color: #fff;
     background: #FF6F61;
     border-radius: 0;
     transition: all .3s;
@@ -760,7 +838,7 @@ a:focus {
 
 .contact .form .btn:hover {
     color: #FF6F61;
-    background: #222222;
+    background: #fff;
 }
 
 /**********************************/

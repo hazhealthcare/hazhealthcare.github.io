@@ -78,6 +78,44 @@ document.addEventListener('DOMContentLoaded', function () {
     const servicePanels = document.querySelectorAll('.service-panel');
     const filterButtons = document.querySelectorAll('#portfolio-flters li');
 
+    function initServiceTables() {
+        if (!window.jQuery || !jQuery.fn.DataTable) {
+            return;
+        }
+
+        jQuery('.service-table').each(function () {
+            const $table = jQuery(this);
+            if ($table.hasClass('dataTable')) {
+                $table.DataTable().destroy();
+            }
+        });
+
+        jQuery('.service-table').DataTable({
+            paging: false,
+            searching: false,
+            info: false,
+            ordering: true,
+            order: [[0, 'asc']],
+            autoWidth: false,
+            responsive: true,
+            columnDefs: [{
+                targets: 1,
+                type: 'num',
+                render: function (data, type) {
+                    const value = String(data || '').replace(/Rp|rb|\s+/gi, '').replace(/,/g, '');
+                    const match = value.match(/\d+(?:\.\d+)?/g);
+                    const numericValue = match ? Number(match[0]) : 0;
+
+                    if (type === 'sort' || type === 'type') {
+                        return numericValue;
+                    }
+
+                    return data;
+                }
+            }]
+        });
+    }
+
     function showServicePanel(targetSelector) {
         const targetClass = targetSelector.replace('.', '');
 
@@ -97,17 +135,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 panel.style.transform = isVisible ? 'translateY(0)' : 'translateY(8px)';
             });
 
-            if (window.jQuery && jQuery.fn.DataTable) {
-                jQuery('.service-table').DataTable().destroy();
-                jQuery('.service-table').DataTable({
-                    paging: false,
-                    searching: false,
-                    info: false,
-                    ordering: false,
-                    autoWidth: false,
-                    responsive: true
-                });
-            }
+            initServiceTables();
         }, 140);
     }
 
